@@ -1,0 +1,1 @@
+To use the engine, just place the engine.cpp file in your project's directory and place a `#include <'engine.cpp>` statement at the top! From there, you can use all the engine's functions (as well as the basic SDL functions themselves) directly from your game file. When compiling, make sure you link the sdl libraries (specificaly, SDL2 SDL2main SDL2_image SDL2_ttf SDL2_mixer)
